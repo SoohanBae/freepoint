@@ -1,0 +1,10 @@
+build/
+.gradle/
+.git/
+.gitignore
+.idea/
+*.iml
+bin/
+out/
+*.md
+!README.md
